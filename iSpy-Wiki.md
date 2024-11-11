@@ -1,6 +1,6 @@
 # **Index**
 
-[Introduction](https://github.com/DevvAlchemy/iSpy-Assignment-4/wiki/iSpy-Wiki/_edit#introduction)
+[Introduction]()
 
 [License](https://github.com/DevvAlchemy/iSpy-Assignment-4/wiki/iSpy-Wiki/_edit#license)
 
