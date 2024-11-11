@@ -4,9 +4,9 @@
 
 [License](https://github.com/DevvAlchemy/iSpy-Assignment-4/wiki/iSpy-Wiki/_edit#license)
 
-[Reasoning](https://github.com/DevvAlchemy/iSpy-Assignment-4/wiki/iSpy-Wiki/_edit#reasoning)
+[Reasoning]()
 
-[Conclusion](https://github.com/DevvAlchemy/iSpy-Assignment-4/wiki/iSpy-Wiki/_edit#conclusion)
+[Conclusion]()
 
 ## Introduction
 Welcome to iSpy, where privacy and security are at the core of everything we build. iSpy is all about protecting user data in an increasingly complex digital world. This project is designed for those who care about privacy and open-source collaboration. If that’s you, you’re in the right place. Let’s make data protection as natural as breathing.
